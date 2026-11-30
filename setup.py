@@ -78,7 +78,7 @@ setup(name='vasuki',
               'responder<4',
           ],
           'test': [
-              'httpx<0.29',
+              'httpx<0.30',
               'pytest<10',
               'pytest-cov<8',
           ],
